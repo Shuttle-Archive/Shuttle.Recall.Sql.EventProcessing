@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained. Its successor, `Shuttle.Recall.SqlServer.EventProcessing`, is maintained in the [Shuttle.Recall](https://github.com/Shuttle/Shuttle.Recall) mono-repo, in the [`Shuttle.Recall.SqlServer.EventProcessing`](https://github.com/Shuttle/Shuttle.Recall/tree/master/Shuttle.Recall.SqlServer.EventProcessing) folder. Please open issues and pull requests there.
+
 # Sql Server
 
 ```
